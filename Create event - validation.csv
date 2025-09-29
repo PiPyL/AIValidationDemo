@@ -1,0 +1,169 @@
+Box,Item,Validation,Message JP
+イベント基本情報入力欄,[イベント主催団体] Organization,1. Case don't select,1.イベント主催団体を必ず選択してください。
+,イベント主催団体（その他）/Organization other ,,
+,タイトル (必須)・Event name,"1. Case blank
+2. Case input > 255 character","1. タイトルを必ず入力してください。
+2. タイトルには255文字以下の文字例を入力してください。"
+,開催日 (必須)・Event start date,"1. Case don't select
+2. Case select < curent date","1. 開催日を必ず選択してください。
+2. 開催日は今日以降の日付を入力してください。"
+,時間 (必須)・Event start time,1. Case don't select,1. 時間を必ず選択してください。
+,開催場所 (必須)・Event venue,1. Case don't select,1. 開催場所を必ず選択してください。
+,費用 (必須)・Fee,"1. Case blank
+2. Case input <0
+3. Case input decimal number (2,3)
+4. Case input alphabet character
+5. Case input 999999999999999999","1. タイトルを必ず入力してください。
+2. 費用は0より大きい値を入力してください。
+3. Block input decimal number
+4. Block input alphabet character
+5. 費用には{max}以下の数値を入力してください。        "
+,定員・Limited number of participants,"1. Case input <=0
+2. Case input decimal number (2,3)
+3. Case input alphabet character
+4. Case input 999999999999999999","1. 定員は0より大きい値を入力してください。
+2. Block input decimal number
+3. Block input alphabet character
+4. 定員には{max}以下の数値を入力してください。        "
+,対象者など (必須)・Participants,"1. Case blank
+2. Case input > 255 character","1. 対象者などを必ず入力してください。
+2. 対象者などには255文字以下の文字例を入力してください。"
+,お問い合わせ方法（必須）・Register method,"Option 電話番号
+1. Case blank
+2. Case input invalid format (<10 or >11)
+3. Case input alphabet character
+
+Option メールアドレス
+1. Case blank
+2. Case input wrong format email
+3. Case input > 255 charactert ","Option 電話番号
+1. 電話番号を必ず入力してください。
+2. 電話番号は10〜11桁で入力してください。
+3. Block input alphabet character
+
+Option メールアドレス
+1. メールアドレスを必ず入力してください。
+2. 有効なメールアドレスを必ず入力してください。
+3. メールアドレスには255文字以下の文字例を入力してください。"
+,申込方法（必須）・Application method,,
+,申込方法（必須）・Event registration opening start date,"1. Case don't select
+2. Case input < Event start date
+3. Case input invalid format dd/mm/yyyy
+4. Case input invalid format with character
+5. Case input invalid format 29/02/2001
+6. Case input invalid format <script>alert(1)</script>","1. 申込方法を必ず選択してください。
+2. C29
+3. Block input
+4. Block input
+5. Block input
+6. Block input"
+,申込方法（必須）・Event registration opening end date,"1. Case don't select
+2. Case input < Event registration opening start date
+3. Case input invalid format dd/mm/yyyy
+4. Case input invalid format with character
+5. Case input invalid format 29/02/2001
+6. Case input invalid format <script>alert(1)</script>","1. 申込方法を必ず選択してください。
+2. C28
+3. Block input
+4. Block input
+5. Block input
+6. Block input"
+イベント説明,ひとこと説明（必須）・Memo,"1. Case blank
+2. Case input > 255 character","1. ひとこと説明を必ず入力してください。
+2. ひとこと説明には255文字以下の文字例を入力してください。"
+,詳細説明（必須）・Description,"1. Case blank
+2. Case input > 20,000 character","1. 詳細説明を必ず入力してください。
+2. 詳細説明には20,000文字以下の文字例を入力してください。"
+カバー画像,詳細説明（必須）・Event banner,"1. Case upload file invalid (Excel,PDF,Gift)
+2. Case upload fie more than 5Mb","1. C32
+2. 詳細説明は5MBのファイルをアップロードしてください。"
+イベントを紹介するチラシや資料画像をアップロード,画像（任意）・Event photo,"1. Case upload file invalid (Excel,PDF,Gift)
+2. Case upload fie more than 5Mb
+3. Case upload fie more than 5 image","1. C32
+2. 画像は5MBのファイルをアップロードしてください。
+3. C42"
+,プレビュー画像・Memo photo,1. Case input > 255 character,1. プレビュー画像には255文字以下の文字例を入力してください。
+イベント基本情報入力欄,[イベント主催団体] Organization,1. Case don't select,1.イベント主催団体を必ず選択してください。
+,イベント主催団体（その他）/Organization other ,,
+,タイトル (必須)・Event name,"1. Case blank
+2. Case input > 255 character","1. タイトルを必ず入力してください。
+2. タイトルには255文字以下の文字例を入力してください。"
+,開催日 (必須)・Event start date,"1. Case don't select
+2. Case select < curent date","1. 開催日を必ず選択してください。
+2. 開催日は今日以降の日付を入力してください。"
+,時間 (必須)・Event start time,1. Case don't select,1. 時間を必ず選択してください。
+,開催場所 (必須)・Event venue,1. Case don't select,1. 開催場所を必ず選択してください。
+,費用 (必須)・Fee,"1. Case blank
+2. Case input <0
+3. Case input decimal number (2,3)
+4. Case input alphabet character
+5. Case input 999999999999999999","1. タイトルを必ず入力してください。
+2. 費用は0より大きい値を入力してください。
+3. Block input decimal number
+4. Block input alphabet character
+5. 費用には{max}以下の数値を入力してください。        "
+,定員・Limited number of participants,"1. Case input <=0
+2. Case input decimal number (2,3)
+3. Case input alphabet character
+4. Case input 999999999999999999","1. 定員は0より大きい値を入力してください。
+2. Block input decimal number
+3. Block input alphabet character
+4. 定員には{max}以下の数値を入力してください。        "
+,対象者など (必須)・Participants,"1. Case blank
+2. Case input > 255 character","1. 対象者などを必ず入力してください。
+2. 対象者などには255文字以下の文字例を入力してください。"
+,お問い合わせ方法（必須）・Register method,"Option 電話番号
+1. Case blank
+2. Case input invalid format (<10 or >11)
+3. Case input alphabet character
+
+Option メールアドレス
+1. Case blank
+2. Case input wrong format email
+3. Case input > 255 charactert ","Option 電話番号
+1. 電話番号を必ず入力してください。
+2. 電話番号は10〜11桁で入力してください。
+3. Block input alphabet character
+
+Option メールアドレス
+1. メールアドレスを必ず入力してください。
+2. 有効なメールアドレスを必ず入力してください。
+3. メールアドレスには255文字以下の文字例を入力してください。"
+,申込方法（必須）・Application method,,
+,申込方法（必須）・Event registration opening start date,"1. Case don't select
+2. Case input < Event start date
+3. Case input invalid format dd/mm/yyyy
+4. Case input invalid format with character
+5. Case input invalid format 29/02/2001
+6. Case input invalid format <script>alert(1)</script>","1. C2
+2. C29
+3. Block input
+4. Block input
+5. Block input
+6. Block input"
+,申込方法（必須）・Event registration opening end date,"1. Case don't select
+2. Case input < Event registration opening start date
+3. Case input invalid format dd/mm/yyyy
+4. Case input invalid format with character
+5. Case input invalid format 29/02/2001
+6. Case input invalid format <script>alert(1)</script>","1. C2
+2. C28
+3. Block input
+4. Block input
+5. Block input
+6. Block input"
+イベント説明,ひとこと説明（必須）・Memo,"1. Case blank
+2. Case input > 255 character","1. ひとこと説明を必ず入力してください。
+2. ひとこと説明には255文字以下の文字例を入力してください。"
+,詳細説明（必須）・Description,"1. Case blank
+2. Case input > 20,000 character","1. 詳細説明を必ず入力してください。
+2. 詳細説明には20,000文字以下の文字例を入力してください。"
+カバー画像,詳細説明（必須）・Event banner,"1. Case upload file invalid (Excel,PDF,Gift)
+2. Case upload fie more than 5Mb","1. C32
+2. 詳細説明は5MBのファイルをアップロードしてください。"
+イベントを紹介するチラシや資料画像をアップロード,画像（任意）・Event photo,"1. Case upload file invalid (Excel,PDF,Gift)
+2. Case upload fie more than 5Mb
+3. Case upload fie more than 5 image","1. C32
+2. 画像は5MBのファイルをアップロードしてください。
+3. C42"
+,プレビュー画像・Memo photo,1. Case input > 255 character,1. プレビュー画像には255文字以下の文字例を入力してください。
